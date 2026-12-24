@@ -1,0 +1,1 @@
+{"dependencies":{"@gorules/zen-engine":"^2.1.12","xlsx":"^0.18.5"},"description":"Rule-based Decision Platform with AI-assisted Evolution — 判断のライフサイクルを管理するガバナンス層","engines":{"node":">=22.5"},"license":"UNLICENSED","main":"src/index.js","name":"quintari","scripts":{"start":"node src/index.js","test":"node --test test/*.test.js"},"version":"0.1.0"}
